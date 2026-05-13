@@ -1,0 +1,21 @@
+
+{
+  "name": "postgres-sink-payments",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.payments",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "insert",
+    "delete.enabled": "true",
+    "primary.key.mode": "none",
+    
+    "schema.evolution": "basic",
+    "table.name.format": "staging.stg_payments"
+  }
+}

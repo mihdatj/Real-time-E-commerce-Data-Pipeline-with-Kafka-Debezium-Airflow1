@@ -1,0 +1,62 @@
+airflow-scheduler: bộ phận điều phối trung tâm( đọc các file dag, kiểm tra lịch chạy, quyết định task nào dược chạy và khi nào)
+k có scheduler thì hệ thông đứng im, không task nào chạy
+webserver: giao diện quản lý
+worker: nơi thực sự chạy code trong task( nhận task từ scheduler, thực thi python code, bash, sparrk job tùy task định nghĩa), hệ thống lớn có thể scale nhiều worker để chạy song song
+init: chạy để setup( tạo database schema, tạo user admin mặc định..)
+flower:giám sát và cung cấp các thông tin về môi trường các haotj động cảu tác vụ
+postgres:là server lưu metadata airflow trả về
+redis:lập lick và phân phối task đến các worker
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

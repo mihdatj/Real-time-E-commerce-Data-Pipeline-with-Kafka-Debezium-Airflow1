@@ -1,0 +1,21 @@
+{
+  "name": "postgres-sink-product_category_name_translation",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.product_category_name_translation",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "upsert",
+    "delete.enabled": "true",
+    "primary.key.mode": "record_key",
+    "primary.key.fields":"product_category_name",
+
+    "schema.evolution": "basic",
+    "table.name.format": "staging.stg_product_category_name_translation"
+  }
+}
